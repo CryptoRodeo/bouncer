@@ -16,7 +16,7 @@ Bouncer is an authenticator tool for LightOS. When a website or app asks for a s
 - **Adds accounts two ways:** scan the QR code a service shows you, or type in its setup key.
 - **Backs up automatically.** Set a backup password once, and Bouncer keeps an encrypted copy of your accounts up to date after every change.
 - **Restores safely.** Restoring adds missing accounts and never replaces one that already works on your phone.
-- **Stays private.** Bouncer has no internet access and collects nothing. Its only permission is the camera, for scanning QR codes.
+- **Stays private.** Bouncer never connects to the internet and collects nothing. The only permission it asks for is the camera, for scanning QR codes. Light's SDK adds a few standard ones, such as internet access, that Bouncer doesn't use.
 
 ## Using Bouncer
 
