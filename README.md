@@ -48,7 +48,7 @@ Light builds Bouncer from this repository on its own servers. To build it yourse
 
    ```bash
    git clone https://github.com/CryptoRodeo/bouncer.git
-   git clone --branch v0.4.6 https://github.com/lightphone/light-sdk.git
+   git clone --branch v0.4.7 https://github.com/lightphone/light-sdk.git
    ```
 
 2. Replace the SDK's sample tool with a link to Bouncer:
