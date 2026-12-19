@@ -4,6 +4,8 @@ Two-factor codes for the Light Phone III.
 
 Bouncer is an authenticator tool for LightOS. When a website or app asks for a sign-in code, Bouncer shows it. Your accounts stay on your phone, and an encrypted backup keeps them safe if you lose it.
 
+<img src="docs/screenshots/bouncer-code.png" alt="Bouncer showing a sign-in code" width="320">
+
 ## What it does
 
 - **Shows sign-in codes** for the time-based codes (TOTP) most services use, and for counter-based codes (HOTP).
@@ -61,4 +63,4 @@ Light builds Bouncer from this repository on its own servers. To build it yourse
 
 To test on the LightOS emulator, follow the SDK's [emulator guide](https://github.com/lightphone/light-sdk/tree/main/docs/system_app) and set `serverPackage` in `tool/lighttool.toml` as it describes. Switch it back to `com.lightos` before committing.
 
-Design notes, the implementation plan and open follow-ups are in [`docs/`](docs/).
+Working on the code? Start with [`AGENTS.md`](AGENTS.md).
