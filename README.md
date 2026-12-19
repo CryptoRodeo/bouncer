@@ -4,7 +4,11 @@ Two-factor codes for the Light Phone III.
 
 Bouncer is an authenticator tool for LightOS. When a website or app asks for a sign-in code, Bouncer shows it. Your accounts stay on your phone, and an encrypted backup keeps them safe if you lose it.
 
-<img src="docs/screenshots/bouncer-code.png" alt="Bouncer showing a sign-in code" width="320">
+<p>
+  <img src="docs/screenshots/bouncer-accounts.png" alt="Bouncer's account list" width="250">
+  <img src="docs/screenshots/bouncer-code.png" alt="A sign-in code with its countdown" width="250">
+  <img src="docs/screenshots/bouncer-backup.png" alt="The Backup screen" width="250">
+</p>
 
 ## What it does
 
