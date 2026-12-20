@@ -6,7 +6,7 @@ import kotlin.test.assertFalse
 import kotlin.test.assertNull
 
 class AccountTest {
-    private val valid = Account(issuer = "GitHub", label = "me", secret = "JBSWY3DPEHPK3PXP")
+    private val valid = Account(issuer = "GitHub", label = "me", secret = "JBSWY3DPEHPK3PXP") // not a secret
 
     @Test
     fun validAccountHasNoError() {
